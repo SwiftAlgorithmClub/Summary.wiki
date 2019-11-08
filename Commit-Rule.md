@@ -44,7 +44,7 @@ New Playground Page 생성합니다.
 
 > [Markup Formatting Reference](https://developer.apple.com/library/archive/documentation/Xcode/Reference/xcode_markup_formatting_ref/AddingMarkup.html#//apple_ref/doc/uid/TP40016497-CH100-SW1)
 
-<img height="100" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/Commit/5.png">
+<img height="200" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/Commit/5.png">
 
 
 # 오픈소스 (AGString...)
