@@ -62,7 +62,9 @@ PullRequest 를 주시면 됩니다.
 
 ## PullRequest
 
-fork 된 Repository 에서 PullRequest 버튼을 클릭합니다. 
+fork 된 Repository 에서 **"Develop"** 으로 PullRequest 를 생성합니다.
+
+> 자세한 사용법은 [여기](https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/)를 참조하세요.
 
 <img height="150" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/pr1.png">
 
