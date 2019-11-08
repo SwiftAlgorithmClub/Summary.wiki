@@ -1,8 +1,8 @@
-# Introduce
+# OpenCommunity
 
 [![Slack Status](https://slack.parceljs.org/badge.svg)](https://app.slack.com/client/TQ3DCMR08/CQ5KJJ3SA)
 
-<a href="https://open.kakao.com/o/gfCPxcJb" height="24" alt="" src="https://cdn.worldvectorlogo.com/logos/kakaotalk.svg">
+<a href="https://open.kakao.com/o/gfCPxcJb"><img height="24px" src="https://cdn.worldvectorlogo.com/logos/kakaotalk.svg" /></a>
 
 # 코딩테스트
 
