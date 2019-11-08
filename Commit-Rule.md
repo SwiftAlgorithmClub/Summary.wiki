@@ -31,3 +31,30 @@
 
 
 # 오픈소스 (AGString...)
+
+
+PullRequest 를 주시면 됩니다. 
+
+
+
+## Fork
+
+우측에 Fork 를 선택하고 원하는 자신의 Repository 를 선택합니다. 
+
+![](https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/fork.png)
+
+<img height="150" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/fork2.png">
+
+## Branch 생성
+
+**feature/xxx** 기능 목적에 맞는 이름의 브랜치를 생성합니다. 
+
+
+## PullRequest
+
+fork 된 Repository 에서 PullRequest 버튼을 클릭합니다. 
+
+<img height="150" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/pr1.png">
+
+
+
