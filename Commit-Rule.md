@@ -1,5 +1,16 @@
 # 코딩테스트
 
+코딩테스트는 아래 가이드에 따라서 **PullRequest** 없이 **master** 에 **Push** 하시면 됩니다.
+
+## Fork
+
+우측에 Fork 를 선택하고 원하는 자신의 Repository 를 선택합니다. 
+
+![](https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/fork.png)
+
+<img height="150" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/fork2.png">
+
+
 ## Xcode Playground 생성
 
 ### 1. Xcode 좌 하단에 **NewFile** 을 클릭합니다.
