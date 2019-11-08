@@ -4,6 +4,10 @@
 
 <a href="https://open.kakao.com/o/gfCPxcJb"><img height="24px" src="https://cdn.worldvectorlogo.com/logos/kakaotalk.svg" /></a>
 
+<a href="https://www.notion.so/AGString-26a0a99a142b44b388bd2d6835030af0"><img height="24px" src="https://dl2.macupdate.com/images/icons256/57481.png" /></a>
+
+
+
 # 코딩테스트
 
 코딩테스트는 아래 가이드에 따라서 **PullRequest** 없이 **master** 에 **Push** 하시면 됩니다.
