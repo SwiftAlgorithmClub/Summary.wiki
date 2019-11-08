@@ -1,6 +1,8 @@
 # Introduce
 
-[![Slack Status](https://slack.yourdomain.com/badge.svg)](https://app.slack.com/client/TQ3DCMR08/CQ5KJJ3SA)
+[![Slack Status](https://slack.parceljs.org/badge.svg)](https://app.slack.com/client/TQ3DCMR08/CQ5KJJ3SA)
+
+<a href="https://open.kakao.com/o/gfCPxcJb" height="24" alt="" src="https://cdn.worldvectorlogo.com/logos/kakaotalk.svg">
 
 # 코딩테스트
 
