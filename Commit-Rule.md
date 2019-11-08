@@ -1,3 +1,7 @@
+# Introduce
+
+[![Slack Status](https://slack.yourdomain.com/badge.svg)](https://app.slack.com/client/TQ3DCMR08/CQ5KJJ3SA)
+
 # 코딩테스트
 
 코딩테스트는 아래 가이드에 따라서 **PullRequest** 없이 **master** 에 **Push** 하시면 됩니다.
@@ -55,7 +59,4 @@ PullRequest 를 주시면 됩니다.
 fork 된 Repository 에서 PullRequest 버튼을 클릭합니다. 
 
 <img height="150" alt="" src="https://github.com/SwiftAlgorithmClub/Summary/blob/master/Screenshot/pr1.png">
-
-
-[![Slack Status](https://slack.yourdomain.com/badge.svg)](https://app.slack.com/client/TQ3DCMR08/CQ5KJJ3SA)
 
